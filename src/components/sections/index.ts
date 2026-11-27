@@ -1,0 +1,9 @@
+export { HeroSection } from "./HeroSection";
+export { StatsSection } from "./StatsSection";
+export { BentoFeatures } from "./BentoFeatures";
+export { HonestComparisonSection } from "./HonestComparisonSection";
+export { InstitutionsSection } from "./InstitutionsSection";
+export { CommunitySection } from "./CommunitySection";
+export { PrivacyPromiseSection } from "./PrivacyPromiseSection";
+export { FAQSection } from "./FAQSection";
+export { CTASection } from "./CTASection";
